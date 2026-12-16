@@ -1037,7 +1037,23 @@
     "/uditch/update-harga-uditch-di-jakarta-utara/",
     "/uditch/update-harga-uditch-di-jakarta/",
     "/uditch/update-harga-uditch-di-jatiasih-kota-bekasi/",
-    "/uditch/update-harga-uditch-di-jatiuwung-kota-tangerang/"
+    "/uditch/update-harga-uditch-di-jatiuwung-kota-tangerang/",
+    "/uditch/update-harga-uditch-di-jakarta-barat/",
+    "/uditch/update-harga-uditch-di-jasinga-kab-bogor/",
+    "/uditch/update-harga-uditch-di-jonggol-kab-bogor/",
+    "/uditch/update-harga-uditch-di-kab-bandung/",
+    "/uditch/update-harga-uditch-di-kab-bogor/",
+    "/uditch/update-harga-uditch-di-kab-tangerang/",
+    "/uditch/update-harga-uditch-di-kalideres-jakarta-barat/",
+    "/uditch/update-harga-uditch-di-karangbahagia-kab-bekasi/",
+    "/uditch/update-harga-uditch-di-kebayoran-lama-jakarta-selatan/",
+    "/uditch/update-harga-uditch-di-kebon-jeruk-jakarta-barat/",
+    "/uditch/update-harga-uditch-di-kecamatan-bogor-barat-kota-bogor/",
+    "/uditch/update-harga-uditch-di-kecamatan-bogor-selatan-kota-bogor/",
+    "/uditch/update-harga-uditch-di-kecamatan-bogor-tengah-kota-bogor/",
+    "/uditch/update-harga-uditch-di-kecamatan-cikupa-kab-tangerang/",
+    "/uditch/update-harga-uditch-di-kecamatan-cisauk-kab-tangerang/",
+    "/uditch/update-harga-uditch-di-kecamatan-curug-kab-tangerang/"
   ],
   "failed": {
     "/blog/cor-rumah-habis-berapa/": 1,
@@ -1166,7 +1182,10 @@
     "/uditch/update-harga-uditch-di-bojongsari-depok/": 1,
     "/uditch/update-harga-uditch-di-cengkareng-jakarta-barat/": 2,
     "/uditch/update-harga-uditch-di-jakarta-barat/": 1,
-    "/uditch/update-harga-uditch-di-jakarta-pusat/": 1,
-    "/uditch/update-harga-uditch-di-jasinga-kab-bogor/": 1
+    "/uditch/update-harga-uditch-di-jakarta-pusat/": 2,
+    "/uditch/update-harga-uditch-di-jasinga-kab-bogor/": 1,
+    "/uditch/update-harga-uditch-di-jayanti-kab-tangerang/": 1,
+    "/uditch/update-harga-uditch-di-karangtengah-kota-tangerang/": 1,
+    "/uditch/update-harga-uditch-di-kecamatan-jambe-kab-tangerang/": 1
   }
 }
