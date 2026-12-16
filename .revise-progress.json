@@ -1020,7 +1020,24 @@
     "/uditch/update-harga-uditch-di-cinambo-kota-bandung/",
     "/uditch/update-harga-uditch-di-cinere-depok/",
     "/uditch/update-harga-uditch-di-ciomas-kab-bogor/",
-    "/uditch/update-harga-uditch-di-cipayung-jakarta-timur/"
+    "/uditch/update-harga-uditch-di-cipayung-jakarta-timur/",
+    "/uditch/update-harga-uditch-di-cipondoh-kota-tangerang/",
+    "/uditch/update-harga-uditch-di-ciputat-timur-tangerang-selatan/",
+    "/uditch/update-harga-uditch-di-citeureup-kab-bogor/",
+    "/uditch/update-harga-uditch-di-coblong-kota-bandung/",
+    "/uditch/update-harga-uditch-di-depok/",
+    "/uditch/update-harga-uditch-di-dramaga-kab-bogor/",
+    "/uditch/update-harga-uditch-di-duren-sawit-jakarta-timur/",
+    "/uditch/update-harga-uditch-di-gambir-jakarta-pusat/",
+    "/uditch/update-harga-uditch-di-gedebage-kota-bandung/",
+    "/uditch/update-harga-uditch-di-grogol-petamburan-jakarta-barat/",
+    "/uditch/update-harga-uditch-di-gunung-putri-kab-bogor/",
+    "/uditch/update-harga-uditch-di-jagakarsa-jakarta-selatan/",
+    "/uditch/update-harga-uditch-di-jakarta-timur/",
+    "/uditch/update-harga-uditch-di-jakarta-utara/",
+    "/uditch/update-harga-uditch-di-jakarta/",
+    "/uditch/update-harga-uditch-di-jatiasih-kota-bekasi/",
+    "/uditch/update-harga-uditch-di-jatiuwung-kota-tangerang/"
   ],
   "failed": {
     "/blog/cor-rumah-habis-berapa/": 1,
@@ -1147,6 +1164,9 @@
     "/uditch/update-harga-uditch-di-andir-kota-bandung/": 1,
     "/uditch/update-harga-uditch-di-bojongmangu-kab-bekasi/": 1,
     "/uditch/update-harga-uditch-di-bojongsari-depok/": 1,
-    "/uditch/update-harga-uditch-di-cengkareng-jakarta-barat/": 2
+    "/uditch/update-harga-uditch-di-cengkareng-jakarta-barat/": 2,
+    "/uditch/update-harga-uditch-di-jakarta-barat/": 1,
+    "/uditch/update-harga-uditch-di-jakarta-pusat/": 1,
+    "/uditch/update-harga-uditch-di-jasinga-kab-bogor/": 1
   }
 }
